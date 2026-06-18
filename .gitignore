@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+temp_acquisition/
+reports/
+*.img
+*.bin
+.vscode/
