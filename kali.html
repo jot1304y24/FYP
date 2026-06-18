@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Forensic Carving Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; color: #1f2937; }
+    h1 { color: #111827; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #d1d5db; padding: 0.5rem; text-align: left; }
+    th { background: #f3f4f6; }
+    .Valid { color: #047857; font-weight: bold; }
+    .Corrupted { color: #b45309; font-weight: bold; }
+    .Invalid { color: #b91c1c; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Forensic Carving Report</h1>
+  <p>Signature-based JPEG/PNG carving report.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Filename</th><th>Type</th><th>Start Offset</th><th>End Offset</th>
+        <th>Size</th><th>Confidence</th><th>Entropy</th><th>Status</th><th>Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>recovered_0001.jpg</td><td>JPG</td><td>0</td><td>13625</td><td>13626</td><td>70%</td><td>7.718</td><td class="Corrupted">Corrupted</td><td>image decoder reported corruption: Truncated File Read</td></tr>
+<tr><td>recovered_0002.jpg</td><td>JPG</td><td>1408</td><td>13625</td><td>12218</td><td>100%</td><td>7.94</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0003.jpg</td><td>JPG</td><td>3039980</td><td>3053392</td><td>13413</td><td>70%</td><td>7.72</td><td class="Corrupted">Corrupted</td><td>image decoder reported corruption: Truncated File Read</td></tr>
+<tr><td>recovered_0004.jpg</td><td>JPG</td><td>3041388</td><td>3053392</td><td>12005</td><td>100%</td><td>7.94</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0005.jpg</td><td>JPG</td><td>6189085</td><td>6200298</td><td>11214</td><td>70%</td><td>7.644</td><td class="Corrupted">Corrupted</td><td>image decoder reported corruption: Truncated File Read</td></tr>
+<tr><td>recovered_0006.jpg</td><td>JPG</td><td>6190493</td><td>6200298</td><td>9806</td><td>100%</td><td>7.939</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0007.jpg</td><td>JPG</td><td>10376260</td><td>10386439</td><td>10180</td><td>70%</td><td>7.605</td><td class="Corrupted">Corrupted</td><td>image decoder reported corruption: Truncated File Read</td></tr>
+<tr><td>recovered_0008.jpg</td><td>JPG</td><td>10377668</td><td>10386439</td><td>8772</td><td>100%</td><td>7.937</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0009.jpg</td><td>JPG</td><td>14220542</td><td>14274370</td><td>53829</td><td>100%</td><td>7.968</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0010.jpg</td><td>JPG</td><td>14274372</td><td>14289456</td><td>15085</td><td>100%</td><td>7.905</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0011.jpg</td><td>JPG</td><td>14289458</td><td>14319680</td><td>30223</td><td>100%</td><td>7.921</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0012.jpg</td><td>JPG</td><td>14319682</td><td>14334172</td><td>14491</td><td>100%</td><td>7.902</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0013.jpg</td><td>JPG</td><td>14334174</td><td>14383762</td><td>49589</td><td>100%</td><td>7.956</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0014.jpg</td><td>JPG</td><td>14383764</td><td>14421164</td><td>37401</td><td>100%</td><td>7.966</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0015.jpg</td><td>JPG</td><td>14421166</td><td>14434997</td><td>13832</td><td>100%</td><td>7.894</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0016.jpg</td><td>JPG</td><td>14434999</td><td>14452523</td><td>17525</td><td>100%</td><td>7.914</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0017.jpg</td><td>JPG</td><td>14452525</td><td>14470786</td><td>18262</td><td>100%</td><td>7.909</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0018.jpg</td><td>JPG</td><td>14470788</td><td>14521161</td><td>50374</td><td>100%</td><td>7.962</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0019.jpg</td><td>JPG</td><td>14521163</td><td>14535174</td><td>14012</td><td>100%</td><td>7.887</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0020.jpg</td><td>JPG</td><td>14535176</td><td>14554765</td><td>19590</td><td>100%</td><td>7.922</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0021.jpg</td><td>JPG</td><td>14554767</td><td>14571406</td><td>16640</td><td>100%</td><td>7.567</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0022.jpg</td><td>JPG</td><td>14571408</td><td>14594343</td><td>22936</td><td>100%</td><td>7.8</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0023.jpg</td><td>JPG</td><td>14594345</td><td>14611114</td><td>16770</td><td>100%</td><td>7.889</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0024.jpg</td><td>JPG</td><td>14611116</td><td>14624201</td><td>13086</td><td>100%</td><td>7.864</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0025.jpg</td><td>JPG</td><td>14624203</td><td>14631493</td><td>7291</td><td>100%</td><td>7.769</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0026.jpg</td><td>JPG</td><td>14631495</td><td>14655042</td><td>23548</td><td>100%</td><td>7.93</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0027.jpg</td><td>JPG</td><td>14655044</td><td>14684109</td><td>29066</td><td>100%</td><td>7.748</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0028.jpg</td><td>JPG</td><td>14684111</td><td>14717750</td><td>33640</td><td>100%</td><td>7.929</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0029.jpg</td><td>JPG</td><td>14717752</td><td>14772572</td><td>54821</td><td>100%</td><td>7.962</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0030.jpg</td><td>JPG</td><td>14772574</td><td>14828366</td><td>55793</td><td>100%</td><td>7.941</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0031.jpg</td><td>JPG</td><td>14828368</td><td>14890973</td><td>62606</td><td>100%</td><td>7.968</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0032.jpg</td><td>JPG</td><td>14890975</td><td>14917787</td><td>26813</td><td>100%</td><td>7.944</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0033.jpg</td><td>JPG</td><td>14917789</td><td>14941223</td><td>23435</td><td>100%</td><td>7.911</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0034.jpg</td><td>JPG</td><td>14941225</td><td>14976789</td><td>35565</td><td>100%</td><td>7.941</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0035.jpg</td><td>JPG</td><td>14976791</td><td>14999236</td><td>22446</td><td>100%</td><td>7.903</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0036.jpg</td><td>JPG</td><td>14999238</td><td>15046117</td><td>46880</td><td>100%</td><td>7.96</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0037.jpg</td><td>JPG</td><td>15046119</td><td>15052345</td><td>6227</td><td>100%</td><td>7.728</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0038.jpg</td><td>JPG</td><td>15052347</td><td>15083616</td><td>31270</td><td>100%</td><td>7.946</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0039.jpg</td><td>JPG</td><td>15083618</td><td>15120313</td><td>36696</td><td>100%</td><td>7.954</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0040.jpg</td><td>JPG</td><td>15120315</td><td>15160077</td><td>39763</td><td>100%</td><td>7.959</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0041.jpg</td><td>JPG</td><td>15160079</td><td>15193565</td><td>33487</td><td>100%</td><td>7.951</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0042.jpg</td><td>JPG</td><td>15193567</td><td>15220972</td><td>27406</td><td>100%</td><td>7.943</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0043.jpg</td><td>JPG</td><td>15220974</td><td>15266370</td><td>45397</td><td>100%</td><td>7.972</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0044.jpg</td><td>JPG</td><td>15266372</td><td>15305455</td><td>39084</td><td>100%</td><td>7.96</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0045.jpg</td><td>JPG</td><td>15305457</td><td>15359815</td><td>54359</td><td>100%</td><td>7.972</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0046.jpg</td><td>JPG</td><td>15359817</td><td>15405886</td><td>46070</td><td>100%</td><td>7.958</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0047.jpg</td><td>JPG</td><td>15405888</td><td>15465358</td><td>59471</td><td>100%</td><td>7.964</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0048.jpg</td><td>JPG</td><td>15465360</td><td>15513612</td><td>48253</td><td>100%</td><td>7.962</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0049.jpg</td><td>JPG</td><td>15513614</td><td>15573703</td><td>60090</td><td>100%</td><td>7.963</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0050.jpg</td><td>JPG</td><td>15573705</td><td>15580888</td><td>7184</td><td>100%</td><td>7.761</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0051.jpg</td><td>JPG</td><td>15580890</td><td>15587960</td><td>7071</td><td>100%</td><td>7.756</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0052.jpg</td><td>JPG</td><td>15587962</td><td>15604827</td><td>16866</td><td>100%</td><td>7.888</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0053.jpg</td><td>JPG</td><td>15604829</td><td>15621722</td><td>16894</td><td>100%</td><td>7.888</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0054.jpg</td><td>JPG</td><td>15621724</td><td>15640112</td><td>18389</td><td>100%</td><td>7.917</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0055.jpg</td><td>JPG</td><td>15640114</td><td>15688817</td><td>48704</td><td>100%</td><td>7.962</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0056.jpg</td><td>JPG</td><td>15688819</td><td>15716758</td><td>27940</td><td>100%</td><td>7.945</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0057.jpg</td><td>JPG</td><td>15716760</td><td>15749151</td><td>32392</td><td>100%</td><td>7.945</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0058.jpg</td><td>JPG</td><td>15749153</td><td>15781544</td><td>32392</td><td>100%</td><td>7.945</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0059.jpg</td><td>JPG</td><td>15781546</td><td>15805698</td><td>24153</td><td>100%</td><td>7.93</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0060.jpg</td><td>JPG</td><td>15805700</td><td>15816491</td><td>10792</td><td>100%</td><td>7.817</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0061.jpg</td><td>JPG</td><td>15816493</td><td>15891863</td><td>75371</td><td>100%</td><td>7.961</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0062.jpg</td><td>JPG</td><td>15891865</td><td>15970863</td><td>78999</td><td>100%</td><td>7.971</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0063.jpg</td><td>JPG</td><td>15970865</td><td>16041559</td><td>70695</td><td>100%</td><td>7.968</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0064.jpg</td><td>JPG</td><td>16041561</td><td>16095327</td><td>53767</td><td>100%</td><td>7.974</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0065.jpg</td><td>JPG</td><td>16095329</td><td>16145143</td><td>49815</td><td>100%</td><td>7.97</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0066.jpg</td><td>JPG</td><td>16145145</td><td>16201218</td><td>56074</td><td>100%</td><td>7.966</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0067.jpg</td><td>JPG</td><td>16201220</td><td>16262135</td><td>60916</td><td>100%</td><td>7.972</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0068.jpg</td><td>JPG</td><td>16262137</td><td>16314170</td><td>52034</td><td>100%</td><td>7.953</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0069.jpg</td><td>JPG</td><td>16314172</td><td>16363273</td><td>49102</td><td>100%</td><td>7.969</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0070.jpg</td><td>JPG</td><td>16363275</td><td>16416071</td><td>52797</td><td>100%</td><td>7.971</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0071.jpg</td><td>JPG</td><td>16416073</td><td>16478112</td><td>62040</td><td>100%</td><td>7.975</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0072.jpg</td><td>JPG</td><td>16478114</td><td>16549724</td><td>71611</td><td>100%</td><td>7.963</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0073.jpg</td><td>JPG</td><td>16549726</td><td>16578844</td><td>29119</td><td>100%</td><td>7.944</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0074.jpg</td><td>JPG</td><td>16578846</td><td>16608442</td><td>29597</td><td>100%</td><td>7.931</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0075.jpg</td><td>JPG</td><td>16608444</td><td>16637050</td><td>28607</td><td>100%</td><td>7.951</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0076.jpg</td><td>JPG</td><td>16637052</td><td>16642850</td><td>5799</td><td>100%</td><td>7.692</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0077.jpg</td><td>JPG</td><td>16642852</td><td>16648062</td><td>5211</td><td>100%</td><td>7.647</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0078.jpg</td><td>JPG</td><td>16648064</td><td>16849395</td><td>201332</td><td>100%</td><td>7.925</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0079.jpg</td><td>JPG</td><td>16849397</td><td>17050875</td><td>201479</td><td>100%</td><td>7.926</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0080.jpg</td><td>JPG</td><td>17050877</td><td>17322763</td><td>271887</td><td>100%</td><td>7.969</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0081.jpg</td><td>JPG</td><td>17322765</td><td>17649486</td><td>326722</td><td>100%</td><td>7.984</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0082.jpg</td><td>JPG</td><td>17649488</td><td>18063156</td><td>413669</td><td>100%</td><td>7.984</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0083.jpg</td><td>JPG</td><td>18063158</td><td>18347802</td><td>284645</td><td>100%</td><td>7.981</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0084.jpg</td><td>JPG</td><td>18347804</td><td>18491030</td><td>143227</td><td>100%</td><td>7.836</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0085.jpg</td><td>JPG</td><td>18491032</td><td>18945778</td><td>454747</td><td>100%</td><td>7.986</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0086.jpg</td><td>JPG</td><td>18945780</td><td>19402355</td><td>456576</td><td>100%</td><td>7.987</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0087.jpg</td><td>JPG</td><td>19402357</td><td>19620202</td><td>217846</td><td>100%</td><td>7.958</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0088.jpg</td><td>JPG</td><td>19620204</td><td>19895298</td><td>275095</td><td>100%</td><td>7.967</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+<tr><td>recovered_0089.jpg</td><td>JPG</td><td>19895300</td><td>19947496</td><td>52197</td><td>100%</td><td>7.976</td><td class="Valid">Valid</td><td>validated by Pillow</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
